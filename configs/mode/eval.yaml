@@ -1,0 +1,4 @@
+batch_size: 1
+num_workers: 8
+eval_img_size: [1088, 1696]
+checkpoint_path: "/home/rbertoglio/plant_segmentation_model/outputs/2025-08-29/12-33-50/checkpoints/last_model_upernet.pt"

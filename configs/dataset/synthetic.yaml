@@ -1,0 +1,7 @@
+train_dirs: "./data/synthetic/train_1050/"
+val_dirs: "./data/synthetic/val/"
+test_dirs: "./data/synthetic/test/"
+rgb_mapping:
+  "0,0,0": 0      # Background
+  "0,255,0": 1    # Crop
+  "255,0,0": 2    # Weed

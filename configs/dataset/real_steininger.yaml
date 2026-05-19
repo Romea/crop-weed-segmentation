@@ -1,0 +1,9 @@
+train_dirs:
+  - "./data/real_steininger/train_20/"
+  - "./data/real_steininger/train_1265/"
+val_dirs: "./data/real_steininger/val/"
+test_dirs: "./data/real_steininger/test/"
+rgb_mapping:
+  "0,0,0": 0      # Background
+  "0,255,0": 1    # Crop
+  "255,0,0": 2    # Weed

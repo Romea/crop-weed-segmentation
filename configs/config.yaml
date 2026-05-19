@@ -1,0 +1,4 @@
+defaults:
+  - model: upernet
+  - dataset: real_steininger
+  - mode: train

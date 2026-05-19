@@ -1,0 +1,9 @@
+train_dirs:
+  - "./data/synthetic/train_1050/"
+  - "./data/real_montoldre/train_20/"
+val_dirs: "./data/real_montoldre/val/"
+test_dirs: "./data/real_montoldre/test/"
+rgb_mapping:
+  "0,0,0": 0      # Background
+  "0,255,0": 1    # Crop
+  "255,0,0": 2    # Weed

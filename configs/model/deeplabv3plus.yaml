@@ -1,0 +1,5 @@
+name: deeplabv3plus
+encoder: tu-convnext_base
+encoder_weights: imagenet
+in_channels: 3
+num_classes: 3
